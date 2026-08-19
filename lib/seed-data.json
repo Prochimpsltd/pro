@@ -1,0 +1,242 @@
+{
+  "shop": {
+    "name": "ProChimps",
+    "domain": "prochimps.com",
+    "currency": "EUR",
+    "country": "Malta"
+  },
+  "collections": {
+    "combo-offers": {
+      "title": "Combo Offers",
+      "handle": "combo-offers",
+      "products": [
+        { "title": "Hausberg Combo Offer | Travel Iron with Ceramic Soleplate + Lint Remover with Battery", "handle": "hausberg-combo-offer-travel-iron-with-ceramic-soleplate-lint-remover-with-battery", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/06_206faf9c-7b52-4bbd-b4c0-db66dc7e5628.png?v=1735733737", "price": 18.29, "compareAt": 23.00, "available": true, "vendor": "Hausberg" },
+        { "title": "Combo: AVG 12KG Heat Pump Tumble Dryer + AVG Inverter Washing Machine 12KG (A class, 3yr warranty)", "handle": "combo-offer-avg-12kg-heat-pump-tumble-dryer-avg-inverter-washing-machine-12kg", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsAppImage2025-07-31at16.56.32_665d85c8.jpg?v=1775465938", "price": 899.00, "compareAt": 900.00, "available": true, "vendor": "AVG" },
+        { "title": "Combo: Toshiba 55\" 4K Smart TV + Volkano Soundbar", "handle": "combo-offer-toshiba-55-ultra-hd-4k-smart-tv-volkano-x-hypersonic-series-120w-21-soundbar", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsApp-Image-2025-04-09-at-09-06-39_4fdec953.jpg?v=1744184320", "price": 498.99, "compareAt": 680.00, "available": true, "vendor": "Toshiba - Volkano" },
+        { "title": "Upright Freezer & Fridge Combo (White, Class E)", "handle": "upright-freezer-fridge-combo-white-class-e", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/e78a934d-3eef-437d-80fa-86352e601b06.jpg?v=1761841424", "price": 489.00, "compareAt": null, "available": true, "vendor": "AVG" },
+        { "title": "Combo: AVG 10KG Tumble Dryer + AVG Washing Machine 10Kg", "handle": "combo-offer-avg-10kg-tumble-dryer-avg-washing-machine-10kg", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsAppImage2025-07-31at17.19.06_aec4f7e6.jpg?v=1753972844", "price": 699.00, "compareAt": 750.00, "available": true, "vendor": "AVG" },
+        { "title": "Combo: 2 Black Rattan Outdoor Chairs + Round Patio Table with Tempered Glass – Ø60cm", "handle": "combo-offer-2-black-rattan-outdoor-chair-patio-garden-use-and-dark-brown-round-patio-garden-table-with-transparent-tempered-glass-o60cm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsAppImage2025-07-01at15.55.47_ac82da71.jpg?v=1751375784", "price": 89.00, "compareAt": 125.00, "available": true, "vendor": "ProChimps" },
+        { "title": "Hausberg Combo Offer | Electric Blender with Jar + Electric Popcorn Maker", "handle": "hausberg-combo-offer-electric-blender-with-jar-electric-pop-corn-maker", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/4_bc666bdb-6240-41c3-a826-452cd4d79737.png?v=1735733054", "price": 40.99, "compareAt": 52.00, "available": true, "vendor": "Hausberg" },
+        { "title": "Super Combo Bundle – 5 Essential Home Appliances", "handle": "black-friday-super-combo-bundle-5-appliances", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsAppImage2025-11-12at14.37.40.jpg?v=1763027629", "price": 999.00, "compareAt": null, "available": true, "vendor": "ProChimps" },
+        { "title": "Combo: Hyundai 7kg Washing Machine + AVG 209L Top Mounted Freezer Fridge", "handle": "combo-offer-hyundai-washing-machine-7kg-avg-fridge-with-top-mounted-freezer-209-ltr-static-class-e-white", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVGWaterHeater.png?v=1760360740", "price": 469.00, "compareAt": 589.00, "available": true, "vendor": "Hyundai - AVG" },
+        { "title": "Combo: Toshiba 40\" 4K Smart TV + Volkano Soundbar", "handle": "combo-offer-toshiba-40-ultra-hd-4k-smart-tv-volkano-soundsystem", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Purple_Minimalist_Recording_Sound_System_Music_Logo_1.png?v=1757924712", "price": 289.00, "compareAt": 399.00, "available": true, "vendor": "Toshiba - Volkano" },
+        { "title": "Hyundai 7KG Washing Machine + 7KG Condenser Tumble Dryer Combo", "handle": "hyundai-7kg-washing-machine-7kg-condenser-tumble-dryer-combo-offer", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsAppImage2025-07-09at11.27.21AM.jpg?v=1752065955", "price": 549.00, "compareAt": null, "available": true, "vendor": "Hyundai" },
+        { "title": "Combo: 2 Black Rattan Outdoor Chairs + Round Patio Table with Black Tempered Glass – 60×60cm", "handle": "combo-offer-2-black-rattan-outdoor-chair-patio-garden-use-and", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Gemini_Generated_Image_php72nphp72nphp7.png?v=1779985155", "price": 90.00, "compareAt": 130.00, "available": true, "vendor": "ProChimps" }
+      ]
+    },
+    "kitchen-and-home-appliances": {
+      "title": "Kitchen & Home Appliances",
+      "handle": "kitchen-and-home-appliances",
+      "products": [
+        { "title": "RAF 5L Electric Rice Cooker | Multi-Function | Constant Temperature | 24-Hour Timer", "handle": "raf-rice-cooker-900w", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_a2b079c8-f08d-4943-83c1-e4b6666c2d8c.jpg?v=1745319757", "price": 35.00, "compareAt": 50.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Vacuum Cleaner Bagless | 1200W Motor | 3L Volume | 3yr Warranty", "handle": "vacuum-cleaner-1200w-aluminum-wire-motor-3l-volume", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/B1.jpg?v=1747914614", "price": 68.99, "compareAt": 97.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF 12L Air Fryer 8-in-1 | Large Capacity Oil-Free Fryer | Healthy Low Fat Cooking", "handle": "raf-air-frayer-8-in-1-12l-lagre-capacity-low-fat-cooking-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/6_bf027b9d-6cdc-42d9-a0d1-fc0c83dbf3eb.jpg?v=1749046936", "price": 45.01, "compareAt": 64.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Popcorn Machine | 1200W | 2.5L | Hot Air Technology | Easy To Clean", "handle": "raf-popcorn-machine-1200w-2-6l-large-capacity-hot-air-blowing-technology-easy-to-clean-fast-and-convenient-3-years-warranty", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/4_f601e639-5c44-446e-9984-488ec2c270e4.jpg?v=1700525139", "price": 19.00, "compareAt": 27.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Food Processor | 500W | 5L Capacity | 5 Sharp Blades", "handle": "food-processor-500w-5l-capacity-5-sharp-blades-good-quality-safety-in-use-3-years-warannty", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/2_ea6bdfbc-3f8f-4683-bbc5-f0d790989730.jpg?v=1701343470", "price": 35.00, "compareAt": 49.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Hand Hanging Ironing Machine | 1370W | Stainless Steel Panel", "handle": "no-name-6", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/products/hand-hanging-ironing-machine-r-1269-38757515952344.jpg?v=1673650455", "price": 35.00, "compareAt": 39.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Electric Food Steamer 12L | 1000-1200W | Rapid Steam Release", "handle": "food-steamer-4l-4l-4l-capacity-rapid-steam-release-1300ml-volume-1000-1200w", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/8_dfb52193-630e-4304-ab88-0edb540e4bda.jpg?v=1749047461", "price": 29.00, "compareAt": 51.00, "available": true, "vendor": "RAF" },
+        { "title": "Hausberg 2-in-1 Vertical Vacuum Cleaner", "handle": "hausberg-vertical-vacuum-cleaner", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/HB-2025NG_1.png?v=1733147570", "price": 39.00, "compareAt": 69.00, "available": true, "vendor": "Hausberg" },
+        { "title": "RAF Air Fryer 3L | 1500W | Temperature Control | 60-Minute Timing", "handle": "air-fryer-r-5237", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/12_0075b9e9-ea7a-4123-a689-de98a9dde271.jpg?v=1749378336", "price": 35.00, "compareAt": 50.00, "available": true, "vendor": "RAF" },
+        { "title": "Torbou Cordless Wet & Dry Vacuum Cleaner | 220W | <76dB | 68AW Suction", "handle": "torbou-corded-wet-and-dry-vacuum-cleaner", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/IMG-20240325-WA0033.jpg?v=1711372322", "price": 159.01, "compareAt": 299.00, "available": true, "vendor": "Torbou" },
+        { "title": "RAF Electric Pressure Cooker | 24H Timer | 6L Capacity | Constant Temperature", "handle": "electric-pressure-cooker-24h-appointment-6l-capacity-constant-temperature-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/H9de4cd64092d45b987ccc5839d3dcab83.webp?v=1765535523", "price": 68.99, "compareAt": 83.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Sandwich Maker | 850W | Double Sided Heating | Non-Stick Coating", "handle": "raf-sandwich-maker-850w-double-sided-heating-uniform-heat-non-stick-coating-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/4_45083816-8ee3-4f0c-84e6-4e1e4701b69f.jpg?v=1713190454", "price": 17.70, "compareAt": 26.00, "available": false, "vendor": "RAF" }
+      ]
+    },
+    "air-conditioner-fans-1": {
+      "title": "Air Conditioners & Fans",
+      "handle": "air-conditioner-fans-1",
+      "products": [
+        { "title": "Torbou 3-in-1 Metal Stand Fan 18\" 80W | 5 Aluminum Blades | 3 Speed", "handle": "zonova-3in1-metal-fan-18-5-aluminum-blades-3-speed-heavy-duty-motor-stand-table-wall-mountable", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/fan_3_in1_2026.png?v=1779873548", "price": 39.00, "compareAt": 59.00, "available": true, "vendor": "Torbou" },
+        { "title": "KANION Air Conditioner 12000 BTU (with Installation)", "handle": "kanion-zonova-air-conditioners", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/kanionac.jpg?v=1716797846", "price": 489.99, "compareAt": null, "available": true, "vendor": "KANION" },
+        { "title": "Omega 18\" Oscillating High Speed Stand Fan with Remote 120W", "handle": "omega-18-oscillating-high-speed-stand-fan-with-remote-120w-mistralrem", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/mistralrem.webp?v=1750763072", "price": 69.99, "compareAt": 92.00, "available": true, "vendor": "Omega" },
+        { "title": "Zonova 20\" Floor Fan | 220V Copper Motor | 60W | 5 PP Blades", "handle": "electric-fan-kyt-50-c14", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/mmexport1686314015105.png?v=1688120850", "price": 34.99, "compareAt": 52.00, "available": false, "vendor": "Zonova" },
+        { "title": "Omega 18\" Stand Fan 55W ZIFFA", "handle": "omega-18-stand-fan-55w-ziffa-ziffa", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/rr.webp?v=1750764497", "price": 45.01, "compareAt": 60.00, "available": true, "vendor": "Omega" },
+        { "title": "Omega 18\" Oscillating High Speed Wall Fan with Remote & Timer 100W", "handle": "omega-18-oscillating-high-speed-wall-fan-with-remote-and-timer-100w-frisk", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/frisk.webp?v=1750764082", "price": 69.99, "compareAt": 99.00, "available": true, "vendor": "Omega" },
+        { "title": "Omega 16\" Stand Fan 40W ZIPPY", "handle": "omega-16-stand-fan-40w-zippy-zippy", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/zippy.webp?v=1750764966", "price": 34.99, "compareAt": 45.00, "available": true, "vendor": "Omega" },
+        { "title": "RAF Electric Fan | 3 Blades | Class A | 3 Speed", "handle": "raf-electric-fan-3-blades-class-a-energy-efficiency-3-adjust-speed", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/H44363cf3b7004d008f188f36f89fe861E.jpg?v=1722516962", "price": 17.98, "compareAt": 25.00, "available": false, "vendor": "RAF" },
+        { "title": "REMAX Tower Fan", "handle": "remax-led-lamp-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/obrazek_2026-05-06_112802338.png?v=1778059687", "price": 29.00, "compareAt": null, "available": true, "vendor": "REMAX" },
+        { "title": "KANION Portable Air Conditioner 12000BTU", "handle": "kanion-portable-air-conditioner-12000btu-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsApp-Image-2024-08-07-at-17-54-48_d2428bac.jpg?v=1737643985", "price": 399.01, "compareAt": 449.00, "available": true, "vendor": "KANION" },
+        { "title": "Zonova Air Conditioner 12000 BTU (with Installation)", "handle": "zonova-air-conditioner-12000-btu", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsAppImage2025-07-31at12.35.21_88e9be0e.jpg?v=1753955116", "price": 479.00, "compareAt": 525.00, "available": true, "vendor": "Zonova" },
+        { "title": "Mini Air Cooler WT 309 (Green)", "handle": "mini-air-cooler", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/81e65bd981402374bca10adf2605d231.jpg?v=1684233378", "price": 29.00, "compareAt": 45.00, "available": false, "vendor": "ProChimps" }
+      ]
+    },
+    "air-fryers": {
+      "title": "Air Fryers",
+      "handle": "air-fryers",
+      "products": [
+        { "title": "RAF 12L Air Fryer 8-in-1 | Large Capacity Oil-Free Fryer", "handle": "raf-air-frayer-8-in-1-12l-lagre-capacity-low-fat-cooking-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/6_bf027b9d-6cdc-42d9-a0d1-fc0c83dbf3eb.jpg?v=1749046936", "price": 45.01, "compareAt": 64.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Air Fryer 3L | 1500W | Temperature Control | 60-Minute Timing", "handle": "air-fryer-r-5237", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/12_0075b9e9-ea7a-4123-a689-de98a9dde271.jpg?v=1749378336", "price": 35.00, "compareAt": 50.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Air Fryer Double Basket 5L + 5L | Temperature Control | Non-Stick", "handle": "raf-air-fryer-8l-temperature-control-non-stick-coating", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_e0d97528-5917-45b0-bd53-704f10e136f4.jpg?v=1761125607", "price": 109.00, "compareAt": 169.00, "available": false, "vendor": "RAF" },
+        { "title": "Hausberg HB-2343AB Air Fryer 6.5L | Glass Basket | 12 Programs | Touchscreen", "handle": "air-fryer-hausberg-hb-2343ab-6-5l-glass-basket-12-programs-touchscreen-1200w-1400w-65-200-c-white", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/hausberg-white-air-fryer-with-glass-basket-on-cream-background.png?v=1767357687", "price": 75.00, "compareAt": 129.05, "available": false, "vendor": "Hausberg" },
+        { "title": "RAF Air Fryer 3L | 1500W | Temperature Control | Multi-Purpose", "handle": "air-fryer-4-8l-temperature-control-multi-purpose-machine-1500w-oil-can-be-reduced-by-80-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/image_18_-Photoroom.png?v=1745404500", "price": 45.01, "compareAt": 75.00, "available": false, "vendor": "RAF" },
+        { "title": "Hausberg HB-2373NG Double Hot Air Fryer | 8.4L | 14 Programs | LED Display", "handle": "hausberg-hb-2373ng-double-hot-air-fryer-2200-2400w-8-4l-capacity-adjustable-thermostat-with-led-display-individual-digital-control-14-preset-programs-60-min-timer-cooling-fan-black", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/hausberg-double-hot-air-fryer-on-cream-background.png?v=1767357094", "price": 85.00, "compareAt": 137.75, "available": false, "vendor": "Hausberg" },
+        { "title": "RAF 8L Air Fryer 1800W | Digital | Temperature Control | Non-Stick", "handle": "raf-air-fryer-1800w-80l-capacity-non-stick-coating-temperature-control-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_23994244-e735-4f8d-baff-1a1bc7a7478b.jpg?v=1744725277", "price": 89.00, "compareAt": 196.07, "available": false, "vendor": "RAF" },
+        { "title": "RAF Air Fryer | 4L | 2200W | Dual Heating | Touch Screen Control", "handle": "raf-airfryer-4l-capacity-2200w-power-dual-heating-temperature-control-non-stick-coating-touch-screen-control", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_b5e30e5d-bed0-4420-aee9-076faddb0df1.jpg?v=1742382281", "price": 55.00, "compareAt": 119.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Double Basket 5L + 5L | Non-Stick Coating | Temperature Control", "handle": "raf-double-basket-45l-45l-non-stick-coating-temperature-control", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/7.jpg?v=1761120717", "price": 129.00, "compareAt": 189.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Air Fryer | 8L | 1700W | APP Control | Non-Stick Coating", "handle": "raf-air-fryer-8l-capacity-1700w-timer-control-temperature-control-non-stick-coating-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_1996f7d0-e421-4d84-9124-28b7f44d5c21.jpg?v=1748285847", "price": 95.00, "compareAt": 139.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Air Fryer | 1800W | 10L | Heating Indicator | Non-Stick", "handle": "raf-air-fryer-1800w-10l-capacity-heating-indicator-temperature-control-non-stick-skillet-amp-basket", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_880f746a-732c-4485-bb46-0d4f79a7fa94.jpg?v=1748268376", "price": 110.00, "compareAt": 135.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Electric Oven & Air Fryer & Toaster | 32L | 1700W | Glass Door", "handle": "raf-electric-oven-air-fryer-toaster-32l-capacity-1700w-visual-glass-door-temperature-control", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_dfe636e8-386e-46ac-a4d1-e902358f6221.jpg?v=1744723872", "price": 145.00, "compareAt": 181.67, "available": false, "vendor": "RAF" }
+      ]
+    },
+    "white-goods": {
+      "title": "Washing Machines & Tumble Dryers",
+      "handle": "white-goods",
+      "products": [
+        { "title": "Hyundai 7kg Washing Machine – 1000rpm Spin | 16 Programs | Low Power", "handle": "hyundai-7kg-washing-machine-1000rpm-spin-16-programs-low-power-consumption", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/hyundai-7kg-washing-machine-on-cream-background.png?v=1767359110", "price": 249.00, "compareAt": 327.00, "available": true, "vendor": "Hyundai" },
+        { "title": "AVG 7kg Washing Machine | 1000 RPM | 15 Programs | Quick Wash | Child Lock", "handle": "washing-machine-7kgs-1000rpm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_washing_machine_7KG.png?v=1740739882", "price": 249.00, "compareAt": 360.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG 10L Water Heater | Enamel Tank | Class A | Under-Sink | 1500W", "handle": "avg-water-heater-10lts-under-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_Water_heater.png?v=1759831839", "price": 79.00, "compareAt": 115.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG 10KG Washing Machine | Steam Wash | Delay Start | Child Lock | 1400 RPM", "handle": "avg-washing-machine-10k-drum-clean-reminder-steam-wash-delay-start-child-lock", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/IMG_9003.jpg?v=1766394604", "price": 341.99, "compareAt": 525.00, "available": true, "vendor": "AVG" },
+        { "title": "Hyundai 10KG Washing Machine | 1200RPM | Inverter Motor | Energy Efficient", "handle": "hyundai-washer-10kgs-capacity-1200rpm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/HYUNDAI10K.png?v=1757940825", "price": 399.01, "compareAt": 449.00, "available": true, "vendor": "Hyundai" },
+        { "title": "AVG Washing Machine 9KG | 1400RPM | A+++ | Steam Wash | 14 Programs", "handle": "avg-washing-machine-9kg-1400rm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/1400RPM.png?v=1740653141", "price": 329.00, "compareAt": 429.00, "available": true, "vendor": "AVG" },
+        { "title": "Hyundai Washer 10KG | 1200RPM", "handle": "hyundai-washer-10kgs-capacity-1200rpm-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/33f80470-8cf6-4e0f-9f7e-e2bbb4ba8b0d.png?v=1760533003", "price": 356.40, "compareAt": 533.00, "available": true, "vendor": "Hyundai" },
+        { "title": "AVG Washing Machine 1200rpm 7Kg | MFE70U1202 | Quick Wash", "handle": "avg-midea-washing-machine-1200rpm-7kg-d-mfe70u1202", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_Washing_Machine_mfe70u1202_2.png?v=1768840362", "price": 245.00, "compareAt": 299.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG Tumble Dryer 8KG Heat Pump | 16 Programs | Auto Anti-Creasing | Child Lock", "handle": "avg-condensing-tumble-dryer-9kgs", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/1_V443BGTMWX0SrH7Gmg2w.png?v=1756464353", "price": 395.01, "compareAt": 497.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG 10kg Tumble Dryer | 16 Programs | Auto Anti-Creasing | Delay Timer", "handle": "tumble-dryer-condenser-10kg-b-class", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Tumble_Dryer_10Kgs.png?v=1756121382", "price": 439.00, "compareAt": 599.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG 12KG Heat Pump Tumble Dryer | A+ Energy Efficiency", "handle": "avg-12kg-heat-pump-tumble-dryer-a-energy-efficiency", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Tumble_Dryer_10Kgs_18a59777-5ee0-4569-8051-091b54a2d32a.webp?v=1753953312", "price": 475.00, "compareAt": 650.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG Top Mounted Fridge Freezer | 213L | Energy Class E | 216L Total", "handle": "top-mounted-fridge-freezer", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_Fridge_freezer.png?v=1741000748", "price": 254.99, "compareAt": 320.00, "available": true, "vendor": "AVG" }
+      ]
+    },
+    "washing-machines": {
+      "title": "Washing Machines",
+      "handle": "washing-machines",
+      "products": [
+        { "title": "Hyundai 7kg Washing Machine – 1000rpm Spin | 16 Programs | Low Power", "handle": "hyundai-7kg-washing-machine-1000rpm-spin-16-programs-low-power-consumption", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/hyundai-7kg-washing-machine-on-cream-background.png?v=1767359110", "price": 249.00, "compareAt": 327.00, "available": true, "vendor": "Hyundai" },
+        { "title": "AVG 7kg Washing Machine | 1000 RPM | 15 Programs | Quick Wash | Child Lock", "handle": "washing-machine-7kgs-1000rpm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_washing_machine_7KG.png?v=1740739882", "price": 249.00, "compareAt": 360.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG 10KG Washing Machine | Steam Wash | Delay Start | Child Lock | 1400 RPM", "handle": "avg-washing-machine-10k-drum-clean-reminder-steam-wash-delay-start-child-lock", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/IMG_9003.jpg?v=1766394604", "price": 341.99, "compareAt": 525.00, "available": true, "vendor": "AVG" },
+        { "title": "Hyundai 10KG Washing Machine | 1200RPM | Inverter Motor | Energy Efficient", "handle": "hyundai-washer-10kgs-capacity-1200rpm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/HYUNDAI10K.png?v=1757940825", "price": 399.01, "compareAt": 449.00, "available": true, "vendor": "Hyundai" },
+        { "title": "AVG Washing Machine 9KG | 1400RPM | A+++ | Steam Wash | 14 Programs", "handle": "avg-washing-machine-9kg-1400rm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/1400RPM.png?v=1740653141", "price": 329.00, "compareAt": 429.00, "available": true, "vendor": "AVG" },
+        { "title": "Hyundai Washer 10KG | 1200RPM", "handle": "hyundai-washer-10kgs-capacity-1200rpm-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/33f80470-8cf6-4e0f-9f7e-e2bbb4ba8b0d.png?v=1760533003", "price": 356.40, "compareAt": 533.00, "available": true, "vendor": "Hyundai" },
+        { "title": "AVG Washing Machine 1200rpm 7Kg | MFE70U1202 | Quick Wash", "handle": "avg-midea-washing-machine-1200rpm-7kg-d-mfe70u1202", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_Washing_Machine_mfe70u1202_2.png?v=1768840362", "price": 245.00, "compareAt": 299.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG 10kg Tumble Dryer | 16 Programs | Auto Anti-Creasing | Delay Timer", "handle": "tumble-dryer-condenser-10kg-b-class", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Tumble_Dryer_10Kgs.png?v=1756121382", "price": 439.00, "compareAt": 599.00, "available": true, "vendor": "AVG" },
+        { "title": "Twin Tub Wash & Spin | 12Kg Wash / 5Kg Spin Dryer", "handle": "twin-tub-wash-spin-12kgs-5kg-spin-dryer", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/twin-tub-washing-machine-direct-front-view-on-cream-background.png?v=1767360567", "price": 219.00, "compareAt": 300.00, "available": true, "vendor": "ProChimps" },
+        { "title": "AVG 8kg Washing Machine | 1400RPM Spin | Rapid Wash | Energy Efficient", "handle": "washing-machine-8kgs-1400rpm-variable-variable-heather", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/avg-8kg-washing-machine-on-cream-background.png?v=1767359315", "price": 308.99, "compareAt": 461.00, "available": true, "vendor": "AVG" },
+        { "title": "Torbou Washing Machine 10KG | Steam Wash | Child Lock", "handle": "torbou-washing-machine-10kg-drum-clean-reminder-steam-wash-child-lock", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Torbou10KGWashing.jpg?v=1740661154", "price": 394.99, "compareAt": 599.00, "available": true, "vendor": "Torbou" },
+        { "title": "General 12kg Inverter Washing Machine", "handle": "general-12kg-inverter-washing-machine", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/coastal-mediterranean-laundry-room.png?v=1772108752", "price": 392.99, "compareAt": 543.75, "available": true, "vendor": "General" }
+      ]
+    },
+    "refrigerators": {
+      "title": "Fridge & Freezers",
+      "handle": "refrigerators",
+      "products": [
+        { "title": "AVG Fridge with Top Mounted Freezer | 209L | Static | Class E | Inox", "handle": "avg-fridge-with-top-mounted-freezer-204-ltr-static-class-e", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/91aadc_b5d7b2fdedd147b3aaada34136f8d841_mv2_6a528101-99bb-4d8a-bc92-e6e55d8383e9.jpg?v=1758195432", "price": 235.00, "compareAt": 342.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG Top Mounted Fridge Freezer | 213L | Energy Class E | 216L Total", "handle": "top-mounted-fridge-freezer", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_Fridge_freezer.png?v=1741000748", "price": 254.99, "compareAt": 320.00, "available": true, "vendor": "AVG" },
+        { "title": "Richome Combi Fridge Freezer – Black", "handle": "richome-combi-fridge-freezer-black", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Prochimps_black_fridge.jpg?v=1756215995", "price": 352.99, "compareAt": 520.00, "available": true, "vendor": "Richome" },
+        { "title": "AVG Fridge with Top Mounted Freezer | 204L | Static | Class E | White", "handle": "avg-fridge-with-top-mounted-freezer-204-ltr-static-class-e-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Refrigerator_AVG_HD-273FNW.png?v=1756199138", "price": 219.00, "compareAt": 331.00, "available": true, "vendor": "AVG" },
+        { "title": "Richome Fridge with 3-Drawer Freezer | 244L | 180cm Tall | Class E", "handle": "fridge-freezer-180cm-244ltrs-silver-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/AVG_Refrigerators.png?v=1740999109", "price": 342.00, "compareAt": 399.00, "available": true, "vendor": "Richome" },
+        { "title": "Built-In Fridge with Top Mounted Freezer | 144cm x 54cm", "handle": "fridge-with-a-top-mounted-freezer-144cm-x-54cm", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/obrazek_2026-05-06_124519679.png?v=1778064326", "price": 300.00, "compareAt": 349.00, "available": true, "vendor": "ProChimps" },
+        { "title": "Combi Fridge Freezer | Non Frost | Inox White", "handle": "combi-fridge-freezer-non-frost-inox-wht", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot_2025-09-18_at_13.34.23.png?v=1758195510", "price": 339.00, "compareAt": 545.00, "available": true, "vendor": "AVG" },
+        { "title": "AVG Combi Fridge with 3-Drawer Freezer | 310L | Non Frost | Class E", "handle": "avg-combi-fridge-with-3-drawer-freezer-310ltr-non-frost-class-e", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/avg-combi-fridge-front-view.png?v=1767362867", "price": 417.99, "compareAt": 636.00, "available": true, "vendor": "AVG" },
+        { "title": "KUMTEL HFR-100 Upright Freezer | 88L | Class E | R600a", "handle": "kumtel-hfr-100-upright-freezer-with-88l-capacity-snnst-climate-class-4kg24h-freezing-capacity-r600a-refrigerant-energy-efficiency-class-e-263kg-net-weight-06a-rated-current", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/kumtel.png?v=1756215457", "price": 199.00, "compareAt": 299.00, "available": false, "vendor": "KUMTEL" },
+        { "title": "Midea Table Top Fridge | Retro Style | 86cm | 93L | White", "handle": "midea-table-top-fridge-retro-style-86cm-93l-white", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/MDRD142SLF01.jpg?v=1756215357", "price": 209.00, "compareAt": 215.00, "available": true, "vendor": "Midea" },
+        { "title": "Richome White Fridge with 3-Drawer Freezer | 244L | 180cm Tall", "handle": "fridge-freezer-180cm-244ltrs-white-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/uniplu2-5_92177df4-8eb0-4610-86ea-34370006e7da.png?v=1737645237", "price": 326.00, "compareAt": 335.00, "available": true, "vendor": "Richome" },
+        { "title": "Fridge Freezer Refrigerator | 263L | Automatic Defrost | A+ | Bottom Freezer", "handle": "fridge-freezer-180cm-244ltrs-white-9544", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/r_61240c7f-4bfd-4935-8cc1-6968c51c808b.png?v=1728469734", "price": 339.00, "compareAt": 400.00, "available": false, "vendor": "ProChimps" }
+      ]
+    },
+    "televisions-malta": {
+      "title": "Televisions",
+      "handle": "televisions-malta",
+      "products": [
+        { "title": "Toshiba 43\" Full HD Android Smart TV | Dolby Audio | HDR10", "handle": "toshiba-40-full-hd-smart-tv-android-dolby-audio-hdr10-bluetooth", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/e_36f2b04e-69cf-4868-be5d-7edd3cf51a32.jpg?v=1742817804", "price": 315.00, "compareAt": 355.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Torbou 32\" Television 12V Frameless | HD | HDMI x2 | USB x2", "handle": "32-tv-12v-frameless-hd-resolution-hdmi-3-usb-2-versatile-audio-input-output-options", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Untitled-1.png?v=1707302649", "price": 89.00, "compareAt": 179.00, "available": true, "vendor": "Torbou" },
+        { "title": "Toshiba 50\" 4K Ultra HD Android Smart TV (50UA2363DG)", "handle": "toshiba-50-inch-4k-ultra-hd-android-smart-tv-50ua2363dg", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot2025-10-30at16.38.27.png?v=1761838718", "price": 349.00, "compareAt": 449.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Toshiba 65\" Android QLED 4K UHD Smart TV | WiFi | HDR10", "handle": "toshiba-65-android-tv-qled-4k-uhd-wifi-hdr10", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot2025-10-08at14.01.40.png?v=1759924911", "price": 599.00, "compareAt": 629.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Toshiba 55\" 4K Ultra HD Android Smart TV | HDR | Bluetooth", "handle": "toshiba-55-ultra-hd-4k-smart-tv-android-hdr-bluetooth", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/toshiba55inch.jpg?v=1743151679", "price": 329.00, "compareAt": 499.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Finlux 43\" Full HD Android Smart TV | HDR10 | Bluetooth", "handle": "finlux-43-full-hd-smart-tv-android-hdr10-bluetooth", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/43ffa6677-1.jpg?v=1742812817", "price": 259.00, "compareAt": 290.00, "available": true, "vendor": "Finlux" },
+        { "title": "Toshiba 40\" Full HD Android Smart TV – 40LA2363DG", "handle": "toshiba-40-full-hd-android-smart-tv-40la2363dg", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot_2025-09-10_at_11.02.22.png?v=1757495066", "price": 239.00, "compareAt": 269.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Combo: Toshiba 55\" 4K Smart TV + Volkano Soundbar", "handle": "combo-offer-toshiba-55-ultra-hd-4k-smart-tv-volkano-x-hypersonic-series-120w-21-soundbar", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsApp-Image-2025-04-09-at-09-06-39_4fdec953.jpg?v=1744184320", "price": 498.99, "compareAt": 680.00, "available": true, "vendor": "Toshiba - Volkano" },
+        { "title": "Toshiba 50\" QLED 4K Ultra HD Android Smart TV (50QA2363DG)", "handle": "toshiba-50-inch-qled-4k-ultra-hd-android-smart-tv-50qa2363dg", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot2025-10-30at16.33.37.png?v=1761838427", "price": 299.00, "compareAt": 399.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Toshiba 43\" QLED 4K Ultra HD Android Smart TV (43QA2363DG)", "handle": "toshiba-43-inch-qled-4k-ultra-hd-android-smart-tv-43qa2363dg", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot2025-10-30at16.30.53.png?v=1761838262", "price": 329.00, "compareAt": 349.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Toshiba 50\" 4K Ultra HD Android Smart TV | HDR | Bluetooth", "handle": "toshiba-50-ultra-hd-4k-smart-tv-android-hdr-bluetooth", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/43ua2363dg-1_1_2.jpg?v=1742820047", "price": 348.98, "compareAt": 480.00, "available": true, "vendor": "Toshiba" },
+        { "title": "Toshiba 43\" 4K Ultra HD Android Smart TV | HDR | Bluetooth", "handle": "toshiba-43-ultra-hd-4k-smart-tv-android-hdr-bluetooth", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/k_7be020cd-d70c-42f8-843e-7d82dd87de3b.jpg?v=1742818217", "price": 299.00, "compareAt": 299.00, "available": true, "vendor": "Toshiba" }
+      ]
+    },
+    "new-arrivals": {
+      "title": "New Arrivals",
+      "handle": "new-arrivals",
+      "products": [
+        { "title": "RAF 5L Electric Rice Cooker | Multi-Function | Constant Temperature", "handle": "raf-rice-cooker-900w", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_a2b079c8-f08d-4943-83c1-e4b6666c2d8c.jpg?v=1745319757", "price": 35.00, "compareAt": 50.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Vacuum Cleaner Bagless | 1200W | 3L Volume | 3yr Warranty", "handle": "vacuum-cleaner-1200w-aluminum-wire-motor-3l-volume", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/B1.jpg?v=1747914614", "price": 68.99, "compareAt": 97.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF 12L Air Fryer 8-in-1 | Large Capacity Oil-Free", "handle": "raf-air-frayer-8-in-1-12l-lagre-capacity-low-fat-cooking-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/6_bf027b9d-6cdc-42d9-a0d1-fc0c83dbf3eb.jpg?v=1749046936", "price": 45.01, "compareAt": 64.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Popcorn Machine | 1200W | 2.5L | Hot Air Technology", "handle": "raf-popcorn-machine-1200w-2-6l-large-capacity-hot-air-blowing-technology-easy-to-clean-fast-and-convenient-3-years-warranty", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/4_f601e639-5c44-446e-9984-488ec2c270e4.jpg?v=1700525139", "price": 19.00, "compareAt": 27.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Hand Hanging Ironing Machine | 1370W | Stainless Steel Panel", "handle": "no-name-6", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/products/hand-hanging-ironing-machine-r-1269-38757515952344.jpg?v=1673650455", "price": 35.00, "compareAt": 39.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Air Fryer 3L | 1500W | Temperature Control | 60-Minute Timing", "handle": "air-fryer-r-5237", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/12_0075b9e9-ea7a-4123-a689-de98a9dde271.jpg?v=1749378336", "price": 35.00, "compareAt": 50.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Electric Pressure Cooker | 24H Timer | 6L | Constant Temperature", "handle": "electric-pressure-cooker-24h-appointment-6l-capacity-constant-temperature-1", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/H9de4cd64092d45b987ccc5839d3dcab83.webp?v=1765535523", "price": 68.99, "compareAt": 83.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF 2-in-1 Vacuum Cleaner | 600W | 0.7L | Strong Suction", "handle": "raf-2-in-1-vacuum-cleaner-600w-07l-dust-capacity-lightweight-host-strong-suction", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/17297325796068330.jpg?v=1742467159", "price": 39.00, "compareAt": 70.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Hair Straightener | Dry & Wet | 360° Swivel Cord", "handle": "raf-hair-straightener-dry-wet-dual-use-reduce-hair-damage-360-swivel-cord", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/8_39e184c7-a264-43db-ac01-8508b1b04354.jpg?v=1713313485", "price": 9.99, "compareAt": 19.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Electric Blender | 300W | 600ml | 4 Stainless Steel Blades", "handle": "raf-electric-blender-300w-600ml-capacity-4-stainless-steel-blades-fast-start-easy-to-clean", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/16_0775da40-2ab5-4b73-b852-180e06978f61.jpg?v=1748431516", "price": 25.00, "compareAt": 36.00, "available": true, "vendor": "RAF" },
+        { "title": "RAF Air Fryer Double Basket 5L + 5L | Temperature Control | Non-Stick", "handle": "raf-air-fryer-8l-temperature-control-non-stick-coating", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/5_e0d97528-5917-45b0-bd53-704f10e136f4.jpg?v=1761125607", "price": 109.00, "compareAt": 169.00, "available": false, "vendor": "RAF" },
+        { "title": "RAF Water Dispenser | Hot & Cold | Energy Saving | 1600W", "handle": "raf-water-dispenser-1600w-cold-2l-hot-08l-hot-water-83-95c-cold-water-6-8c", "image": "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/water_zibbenser_white.png?v=1764058254", "price": 119.00, "compareAt": 212.00, "available": true, "vendor": "RAF" }
+      ]
+    }
+  },
+  "menu": [
+    { "title": "All Products", "handle": "all", "href": "/products" },
+    { "title": "Combo Offers", "handle": "combo-offers", "href": "/collections/combo-offers" },
+    { "title": "Kitchen & Home Appliances", "handle": "kitchen-and-home-appliances", "href": "/collections/kitchen-and-home-appliances" },
+    { "title": "Air Conditioners & Fans", "handle": "air-conditioner-fans-1", "href": "/collections/air-conditioner-fans-1" },
+    { "title": "Air Fryers", "handle": "air-fryers", "href": "/collections/air-fryers" },
+    { "title": "Washing Machines & Tumble Dryers", "handle": "white-goods", "href": "/collections/white-goods" },
+    { "title": "Fridge & Freezers", "handle": "refrigerators", "href": "/collections/refrigerators" }
+  ],
+  "productDetails": {
+    "toshiba-65-android-tv-qled-4k-uhd-wifi-hdr10": {
+      "title": "Toshiba 65\" Android QLED 4K UHD Smart TV | WiFi | HDR10",
+      "handle": "toshiba-65-android-tv-qled-4k-uhd-wifi-hdr10",
+      "vendor": "Toshiba",
+      "productType": "Televisions",
+      "price": 599.00,
+      "compareAt": 629.00,
+      "available": true,
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Screenshot2025-10-08at14.01.40.png?v=1759924911"
+      ],
+      "descriptionHtml": "<p>The Toshiba 65″ Android TV is your gateway to an immersive viewing experience, combining stunning QLED technology with 4K UHD resolution for picture clarity that transforms your home entertainment setup. With a sleek 65-inch screen, you'll feel like you're part of the action, whether you're gaming, streaming, or watching your favourite shows.</p><p>Elevate your gaming experience with Toshiba's Gaming Mode, which optimizes the vibrancy of graphics, ensuring that every detail pops on-screen. Enjoy HDR gaming support that enhances visuals, making your gameplay even more exhilarating with stunning, lifelike images.</p><p>Audio is just as essential as visuals, and this television features speakers designed by Onkyo, delivering expertly refined sound that enhances your viewing experience with true power and clarity. With Dolby Audio Processing, your audio is enriched for deeper, clearer sound.</p><h3>Key Features</h3><ul><li>Screen Size: 65″ / 164cm</li><li>Panel Type: Direct Backlight DLED</li><li>Resolution: Ultra HD (3840 x 2160)</li><li>HDR Support: Yes, HDR10</li><li>Smart TV Functionality: Android</li><li>Bluetooth: Yes</li><li>Energy Rating: E</li></ul>"
+    },
+    "raf-air-frayer-8-in-1-12l-lagre-capacity-low-fat-cooking-easy-to-clean": {
+      "title": "RAF 12L Air Fryer 8-in-1 | Large Capacity Oil-Free Fryer | Healthy Low Fat Cooking",
+      "handle": "raf-air-frayer-8-in-1-12l-lagre-capacity-low-fat-cooking-easy-to-clean",
+      "vendor": "RAF",
+      "productType": "Air Fryer",
+      "price": 45.01,
+      "compareAt": 64.00,
+      "available": true,
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/6_bf027b9d-6cdc-42d9-a0d1-fc0c83dbf3eb.jpg?v=1749046936",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/7_2631bd38-3633-49d8-b43f-d2f95601ed02.jpg?v=1749046936",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/1_4e10afa4-3cc7-421d-89ae-1a9d79c4c8a0.jpg?v=1744648345",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/2_a03e9a6f-7a00-4a66-ac9f-afadf4c5c73c.jpg?v=1744648345",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/3_6d163cd0-c8d8-4e17-8f9d-554406d7e25b.jpg?v=1744648345",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/MG_0443_83c4f6ba-b868-45b9-a6e1-c7ef2131e640.jpg?v=1744648345"
+      ],
+      "descriptionHtml": "<h2>Transform Your Cooking with the RAF 12L Air Fryer</h2><p>Experience <strong>healthier cooking without sacrificing taste</strong> with our premium 12-liter air fryer. This versatile 8-in-1 kitchen appliance lets you fry, roast, bake, grill, and more using up to 80% less oil than traditional frying methods.</p><h3>Key Benefits</h3><ul><li><strong>Extra Large 12L Capacity</strong> – Perfect for families and meal prep</li><li><strong>8-in-1 Multifunctional Design</strong> – Air fry, roast, bake, grill, dehydrate, reheat and more</li><li><strong>Healthy Low-Fat Cooking</strong> – Reduce oil by up to 80%</li><li><strong>Easy to Clean</strong> – Non-stick, dishwasher-safe components</li><li><strong>Precise Temperature Control</strong> – Up to 250°C</li><li><strong>60-Minute Timer</strong> with automatic shut-off</li></ul><h3>Technical Specifications</h3><ul><li>Power: 3500W</li><li>Capacity: 12L + 5L Heating Ring</li><li>Voltage: 220-240V / 50Hz</li><li>Temperature Range: Up to 250°C</li><li>Timer: 60 Minutes</li><li>Cable Length: 1.26m</li></ul>"
+    },
+    "hyundai-7kg-washing-machine-1000rpm-spin-16-programs-low-power-consumption": {
+      "title": "Hyundai 7kg Washing Machine – 1000rpm Spin, 16 Programs, Low Power Consumption",
+      "handle": "hyundai-7kg-washing-machine-1000rpm-spin-16-programs-low-power-consumption",
+      "vendor": "Hyundai",
+      "productType": "Free Standing Appliances",
+      "price": 249.00,
+      "compareAt": 327.00,
+      "available": true,
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/hyundai-7kg-washing-machine-on-cream-background.png?v=1767359110",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Untitled-design--12.png?v=1767359110",
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/Untitleddesign_13.png?v=1767359110"
+      ],
+      "descriptionHtml": "<p>Experience superior laundry care with the Hyundai 7kg Washing Machine. Designed for efficiency and convenience, this washing machine features a powerful 1000rpm spin speed and offers a versatile selection of 16 programs, all while ensuring low power consumption.</p><p>The generous 7kg capacity is perfect for both families and individuals. With variable temperature control, you can select the ideal heat setting for different fabric types. Operating at 220-240V and a maximum power of 1800W, the machine guarantees high performance at just 0.74KWh per cycle.</p><h3>Key Features</h3><ul><li>Brand: Hyundai</li><li>Capacity: 7kg</li><li>Max Power: 1800W</li><li>Power Consumption: 0.74KWh</li><li>Spin Speed: 1000rpm (variable)</li><li>Programs: 16 including Quick 15', Eco, Antibacterial and more</li><li>Delay Timer: 24-hour</li><li>Dimensions (H×W×D): 85×60×45 cm</li><li>Warranty: 2 Years</li></ul>"
+    },
+    "combo-offer-toshiba-55-ultra-hd-4k-smart-tv-volkano-x-hypersonic-series-120w-21-soundbar": {
+      "title": "Combo: Toshiba 55\" 4K Smart TV + Volkano Soundbar",
+      "handle": "combo-offer-toshiba-55-ultra-hd-4k-smart-tv-volkano-x-hypersonic-series-120w-21-soundbar",
+      "vendor": "Toshiba - Volkano",
+      "productType": "Combo Offer",
+      "price": 498.99,
+      "compareAt": 680.00,
+      "available": true,
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0610/2152/0088/files/WhatsApp-Image-2025-04-09-at-09-06-39_4fdec953.jpg?v=1744184320"
+      ],
+      "descriptionHtml": "<p>Experience stunning visuals and immersive audio with the combination of the Toshiba 55\" Ultra HD (4K) Smart TV and the Volkano X Hypersonic Series 120W 2.1 Soundbar. This ultimate entertainment duo is designed to elevate your viewing and listening pleasure.</p><p>The Toshiba 55\" Smart TV boasts 2160p resolution with Android Smart TV functionality, HDR technology and Bluetooth. The Volkano X Soundbar delivers 120W total power with a 6.5\" subwoofer for deep bass, 3D Sound Mode and multiple EQ settings.</p><h3>Key Features</h3><ul><li>Toshiba 55\" Ultra HD (4K) Smart TV – Android OS</li><li>HDR + Bluetooth for easy device pairing</li><li>Volkano X Soundbar – 120W total, 6.5\" subwoofer</li><li>Bluetooth 5.0 with 10m range</li><li>Optical, HDMI ARC, USB & AUX inputs</li><li>Includes optical cable, AUX cable, power adapter, remote & manual</li></ul>"
+    }
+  }
+}

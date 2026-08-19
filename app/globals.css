@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #2c3e4a;
+  background: #ffffff;
+}
+
+/* Brand gradient used on buttons/badges */
+.brand-gradient {
+  background-image: linear-gradient(135deg, #ef4b3c 0%, #f26a2e 50%, #f9a03f 100%);
+}
+.brand-text-gradient {
+  background-image: linear-gradient(135deg, #ef4b3c 0%, #f26a2e 55%, #f9a03f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hide scrollbar for horizontal product rails */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Rich text (product descriptions from Shopify) */
+.rte { color: #3d4d58; line-height: 1.7; }
+.rte h2 { font-size: 1.25rem; font-weight: 700; margin: 1.25rem 0 .5rem; color: #22303a; }
+.rte h3 { font-size: 1.05rem; font-weight: 700; margin: 1rem 0 .5rem; color: #22303a; }
+.rte p { margin: .75rem 0; }
+.rte ul { list-style: disc; padding-left: 1.25rem; margin: .75rem 0; }
+.rte li { margin: .3rem 0; }
+.rte strong { color: #22303a; }
+.rte table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.rte th, .rte td { border: 1px solid #e9e2d9; padding: .5rem .75rem; text-align: left; font-size: .9rem; }
+.rte th { background: #fbf7f2; width: 40%; }
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
